@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.db
+models_storage/
+.env
+*.egg-info/
+dist/

@@ -1,0 +1,14 @@
+services:
+  registry:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - registry_data:/data
+      - ./legacy_models:/legacy_models  # mount legacy dir for import
+    environment:
+      - STORAGE_DIR=/data/models
+      - DB_PATH=/data/registry.db
+
+volumes:
+  registry_data:
